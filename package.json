@@ -1,0 +1,19 @@
+{
+  "name": "typescript-telegram-bot-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "bot": "tsx src/bot.ts",
+    "bot:keyboard": "tsx src/bot-keyboard.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
